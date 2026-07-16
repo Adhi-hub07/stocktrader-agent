@@ -1,0 +1,11 @@
+{
+  "default_period": "1y",
+  "price_cache_ttl_minutes": 15,
+  "info_cache_ttl_minutes": 60,
+  "news_cache_ttl_minutes": 10,
+  "news_lookback_hours": 72,
+  "default_watchlist": ["AAPL", "MSFT", "GOOGL"],
+  "account_size": 10000,
+  "risk_per_trade": 0.01,
+  "outlook_weights": { "technical": 0.45, "fundamental": 0.30, "news": 0.25 }
+}
